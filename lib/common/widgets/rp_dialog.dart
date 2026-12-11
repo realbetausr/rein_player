@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
-import 'package:rein_player/utils/constants/rp_colors.dart';
 import 'package:rein_player/utils/localization/locale_keys.dart';
 import 'package:rein_player/common/widgets/rp_dialog_colors.dart';
 

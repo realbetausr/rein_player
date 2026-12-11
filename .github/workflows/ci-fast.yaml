@@ -34,7 +34,7 @@ jobs:
         run: flutter build macos --release
 
       - name: Run packaging script
-        run: ./dist/build.sh macos
+        run: bash ./dist/build.sh macos
 
       - name: Upload DMG artifact
         uses: actions/upload-artifact@v4
@@ -90,7 +90,7 @@ jobs:
           path: reinplayer_linux_amd64_portable.tar.gz
 
       - name: Create .deb package
-        run: ./dist/build.sh deb
+        run: bash ./dist/build.sh deb
 
       - name: Get version from pubspec.yaml
         id: get_version

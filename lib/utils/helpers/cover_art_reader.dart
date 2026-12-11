@@ -19,6 +19,7 @@ class RpCoverArtReader {
       if (head.length < 8) return null;
 
       if (head[0] == 0x49 && head[1] == 0x44 && head[2] == 0x33) {
+        // ignore: unawaited_return_in_try_block
         return _id3(f, head);
       }
       if (head[0] == 0x66 && head[1] == 0x4C && head[2] == 0x61 && head[3] == 0x43) {

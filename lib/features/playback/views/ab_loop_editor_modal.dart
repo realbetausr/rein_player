@@ -5,7 +5,6 @@ import 'package:rein_player/common/widgets/rp_snackbar.dart';
 import 'package:rein_player/features/playback/controller/ab_loop_controller.dart';
 import 'package:rein_player/features/playback/controller/controls_controller.dart';
 import 'package:rein_player/features/playback/models/ab_loop_segment.dart';
-import 'package:rein_player/utils/constants/rp_colors.dart';
 import 'package:rein_player/utils/localization/locale_keys.dart';
 import 'package:rein_player/utils/localization/tr_args.dart';
 import 'package:rein_player/common/widgets/rp_dialog_colors.dart';
