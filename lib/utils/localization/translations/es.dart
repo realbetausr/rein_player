@@ -28,6 +28,7 @@ class EsTranslations {
     LocaleKeys.menuAudio: 'Audio',
     LocaleKeys.menuPreferences: 'Preferencias',
     LocaleKeys.menuKeyboardBindings: 'Atajos de teclado',
+    LocaleKeys.menuResumePlayback: 'Reanudar donde lo dejé',
     LocaleKeys.menuDoubleClickAction: 'Acción al doble clic',
     LocaleKeys.menuMaximizeMinimizeWindow: 'Maximizar/Minimizar ventana',
     LocaleKeys.menuPlayPauseVideo: 'Reproducir/Pausar vídeo',

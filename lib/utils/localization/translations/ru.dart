@@ -28,6 +28,7 @@ class RuTranslations {
     LocaleKeys.menuAudio: 'Аудио',
     LocaleKeys.menuPreferences: 'Параметры',
     LocaleKeys.menuKeyboardBindings: 'Горячие клавиши',
+    LocaleKeys.menuResumePlayback: 'Продолжить с места остановки',
     LocaleKeys.menuDoubleClickAction: 'Действие при двойном клике',
     LocaleKeys.menuMaximizeMinimizeWindow: 'Развернуть/Свернуть окно',
     LocaleKeys.menuPlayPauseVideo: 'Воспроизвести/Пауза',

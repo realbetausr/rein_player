@@ -28,6 +28,7 @@ class ZhCnTranslations {
     LocaleKeys.menuAudio: '音频',
     LocaleKeys.menuPreferences: '首选项',
     LocaleKeys.menuKeyboardBindings: '键盘绑定',
+    LocaleKeys.menuResumePlayback: '从上次位置继续播放',
     LocaleKeys.menuDoubleClickAction: '双击动作',
     LocaleKeys.menuMaximizeMinimizeWindow: '最大化/最小化窗口',
     LocaleKeys.menuPlayPauseVideo: '播放/暂停视频',

@@ -28,6 +28,7 @@ class FrTranslations {
     LocaleKeys.menuAudio: 'Audio',
     LocaleKeys.menuPreferences: 'Préférences',
     LocaleKeys.menuKeyboardBindings: 'Raccourcis clavier',
+    LocaleKeys.menuResumePlayback: 'Reprendre la lecture',
     LocaleKeys.menuDoubleClickAction: 'Action au double-clic',
     LocaleKeys.menuMaximizeMinimizeWindow: 'Agrandir/Réduire la fenêtre',
     LocaleKeys.menuPlayPauseVideo: 'Lire/Mettre en pause',

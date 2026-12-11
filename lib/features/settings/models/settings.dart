@@ -5,6 +5,7 @@ import 'package:rein_player/utils/localization/app_languages.dart';
 class Settings {
   bool isSubtitleEnabled;
   PlaylistType playlistType;
+  bool resumePlayback;
   DoubleClickAction doubleClickAction;
   PlaylistLoadBehavior playlistLoadBehavior;
   PlaylistEndBehavior playlistEndBehavior;
@@ -13,6 +14,7 @@ class Settings {
   Settings({
     this.isSubtitleEnabled = true,
     this.playlistType = PlaylistType.defaultPlaylistType,
+    this.resumePlayback = false,
     this.doubleClickAction = DoubleClickAction.toggleWindowSize,
     this.playlistLoadBehavior = PlaylistLoadBehavior.clearAndReplace,
     this.playlistEndBehavior = PlaylistEndBehavior.showHomeScreen,
@@ -40,6 +42,7 @@ class Settings {
       isSubtitleEnabled:
           json[RpKeysConstants.subtitleEnabledStorageKey] as bool? ?? false,
       playlistType: savedPlaylistType,
+      resumePlayback: json[RpKeysConstants.resumePlaybackKey] as bool? ?? false,
       doubleClickAction: savedDoubleClickAction,
       playlistLoadBehavior: savedPlaylistLoadBehavior,
       playlistEndBehavior: savedPlaylistEndBehavior,
@@ -51,6 +54,7 @@ class Settings {
     return {
       RpKeysConstants.subtitleEnabledStorageKey: isSubtitleEnabled,
       RpKeysConstants.playlistTypeStorageKey: playlistType.name,
+      RpKeysConstants.resumePlaybackKey: resumePlayback,
       RpKeysConstants.doubleClickActionKey: doubleClickAction.name,
       RpKeysConstants.playlistLoadBehaviorKey: playlistLoadBehavior.name,
       RpKeysConstants.playlistEndBehaviorKey: playlistEndBehavior.name,

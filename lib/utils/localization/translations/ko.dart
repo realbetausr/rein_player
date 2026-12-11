@@ -28,6 +28,7 @@ class KoTranslations {
     LocaleKeys.menuAudio: '오디오',
     LocaleKeys.menuPreferences: '환경 설정',
     LocaleKeys.menuKeyboardBindings: '키보드 단축키',
+    LocaleKeys.menuResumePlayback: '이어서 재생',
     LocaleKeys.menuDoubleClickAction: '더블 클릭 동작',
     LocaleKeys.menuMaximizeMinimizeWindow: '창 최대화/최소화',
     LocaleKeys.menuPlayPauseVideo: '동영상 재생/일시정지',

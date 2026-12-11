@@ -28,6 +28,7 @@ class JaTranslations {
     LocaleKeys.menuAudio: '音声',
     LocaleKeys.menuPreferences: '環境設定',
     LocaleKeys.menuKeyboardBindings: 'キーボード設定',
+    LocaleKeys.menuResumePlayback: '前回の続きから再生',
     LocaleKeys.menuDoubleClickAction: 'ダブルクリック動作',
     LocaleKeys.menuMaximizeMinimizeWindow: 'ウィンドウ最大化/最小化',
     LocaleKeys.menuPlayPauseVideo: '動画を再生/一時停止',

@@ -37,6 +37,12 @@ class SettingsController extends GetxController {
     update();
   }
 
+  Future<void> updateResumePlayback(bool enabled) async {
+    settings.resumePlayback = enabled;
+    await storage.saveData(RpKeysConstants.settingsKey, settings.toJson());
+    update();
+  }
+
   Future<void> updateDoubleClickAction(DoubleClickAction action) async {
     settings.doubleClickAction = action;
     await storage.saveData(RpKeysConstants.settingsKey, settings.toJson());

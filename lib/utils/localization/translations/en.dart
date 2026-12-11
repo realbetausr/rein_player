@@ -28,6 +28,7 @@ class EnTranslations {
     LocaleKeys.menuAudio: 'Audio',
     LocaleKeys.menuPreferences: 'Preferences',
     LocaleKeys.menuKeyboardBindings: 'Keyboard Bindings',
+    LocaleKeys.menuResumePlayback: 'Resume Where I Left Off',
     LocaleKeys.menuDoubleClickAction: 'Double-Click Action',
     LocaleKeys.menuMaximizeMinimizeWindow: 'Maximize/Minimize Window',
     LocaleKeys.menuPlayPauseVideo: 'Play/Pause Video',

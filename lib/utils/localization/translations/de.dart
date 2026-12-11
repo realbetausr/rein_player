@@ -28,6 +28,7 @@ class DeTranslations {
     LocaleKeys.menuAudio: 'Audio',
     LocaleKeys.menuPreferences: 'Einstellungen',
     LocaleKeys.menuKeyboardBindings: 'Tastenkombinationen',
+    LocaleKeys.menuResumePlayback: 'Wiedergabe fortsetzen',
     LocaleKeys.menuDoubleClickAction: 'Doppelklick-Aktion',
     LocaleKeys.menuMaximizeMinimizeWindow: 'Fenster maximieren/minimieren',
     LocaleKeys.menuPlayPauseVideo: 'Video abspielen/Pause',
