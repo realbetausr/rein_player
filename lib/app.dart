@@ -2,6 +2,7 @@ import 'package:desktop_drop/desktop_drop.dart';
 // ignore: deprecated_member_use
 import 'package:flutter/material.dart' as flutter_material
     show ThemeData, ThemeMode;
+import 'package:flutter_localizations/flutter_localizations.dart' as fl;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide ThemeData, ThemeMode;
 import 'package:rein_player/bindings/general_bindings.dart';
@@ -59,7 +60,7 @@ class RpApp extends StatelessWidget {
       translations: AppTranslations(),
       locale: _initialLocale(),
       fallbackLocale: const Locale('en'),
-      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      localizationsDelegates: fl.GlobalMaterialLocalizations.delegates,
       supportedLocales:
           AppLanguage.values.map((language) => language.locale).toList(),
       home: Theme(
