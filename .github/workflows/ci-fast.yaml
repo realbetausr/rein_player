@@ -3,7 +3,7 @@ name: CI Fast
 on:
   workflow_dispatch:
   push:
-    branches: ["github-actions-test"]
+    branches: ["github-actions-test", "skin-support-and-lyrics", "main"]
     tags:
       - "v*"
 
@@ -21,7 +21,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: 3.32.0
+          flutter-version: 3.35.1
           cache: true
 
       - name: Check Flutter
@@ -35,6 +35,13 @@ jobs:
 
       - name: Run packaging script
         run: ./dist/build.sh macos
+
+      - name: Upload DMG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: reinplayer_macos_dmg
+          path: dist/dmg/*.dmg
+          if-no-files-found: warn
 
       - name: Upload DMG
         uses: svenstaro/upload-release-action@v2
