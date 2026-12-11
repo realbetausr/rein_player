@@ -412,14 +412,12 @@ cd reinplayer_linux_amd64_portable
 
 ---
 
-### 🏅 Method 4: Arch Linux / Manjaro (AUR)
-
-**Install seamlessly from the [Arch User Repository](https://aur.archlinux.org/packages/reinplayer-bin) using an AUR helper (e.g., `yay` or `paru`):**
-
+### 🏅 Method 4: Arch Linux / Manjaro
 ```bash
-yay -S reinplayer-bin
+git clone https://github.com/realbetausr/rein_player
+cd rein_player/dist/arch
+makepkg -si
 ```
-
 **Benefits:**
 
 - ✅ Dependencies (`mpv`, `gtk3`) are handled automatically

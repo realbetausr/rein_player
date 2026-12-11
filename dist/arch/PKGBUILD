@@ -1,0 +1,28 @@
+pkgname=reinplayer-bin
+pkgver=1.1.0
+pkgrel=1
+pkgdesc="Modern video player built with Flutter and media_kit"
+arch=('x86_64')
+url="https://github.com/realbetausr/rein_player"
+license=('custom')   # match the LICENSE file in the repo
+depends=('gtk3' 'mpv')
+provides=('reinplayer')
+conflicts=('reinplayer')
+options=('!strip')
+noextract=('reinplayer_linux_amd64_portable.tar.gz')
+source=("reinplayer_linux_amd64_portable.tar.gz::${url}/releases/download/v${pkgver}/reinplayer_linux_amd64_portable.tar.gz"
+        "reinplayer.desktop::${url}/raw/v${pkgver}/dist/deb/usr/share/applications/reinplayer.desktop"
+        "reinplayer-256.png::${url}/raw/v${pkgver}/dist/deb/usr/share/icons/hicolor/256x256/apps/reinplayer.png")
+sha256sums=('SKIP' 'SKIP' 'SKIP')
+
+package() {
+  install -d "$pkgdir/opt/reinplayer" "$pkgdir/usr/bin"
+  bsdtar -xf "$srcdir/reinplayer_linux_amd64_portable.tar.gz" -C "$pkgdir/opt/reinplayer"
+  chmod 755 "$pkgdir/opt/reinplayer/rein_player"
+  ln -s /opt/reinplayer/rein_player "$pkgdir/usr/bin/reinplayer"
+
+  install -Dm644 "$srcdir/reinplayer.desktop" \
+    "$pkgdir/usr/share/applications/reinplayer.desktop"
+  install -Dm644 "$srcdir/reinplayer-256.png" \
+    "$pkgdir/usr/share/icons/hicolor/256x256/apps/reinplayer.png"
+}
