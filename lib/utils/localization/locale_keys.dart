@@ -25,6 +25,7 @@ class LocaleKeys {
   static const menuAudio = 'menu.audio';
   static const menuPreferences = 'menu.preferences';
   static const menuKeyboardBindings = 'menu.keyboardBindings';
+  static const menuResumePlayback = 'menu.resumePlayback';
   static const menuDoubleClickAction = 'menu.doubleClickAction';
   static const menuMaximizeMinimizeWindow = 'menu.maximizeMinimizeWindow';
   static const menuPlayPauseVideo = 'menu.playPauseVideo';

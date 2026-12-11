@@ -74,6 +74,8 @@ class VideoAndControlController extends GetxController {
       final video = currentVideo.value;
       final position = ControlsController.to.videoPosition.value;
 
+      if (!SettingsController.to.settings.resumePlayback) return;
+
       if (video == null || position == null) return;
       // Don't save if <5 seconds
       if (position.inSeconds < 5) return;
@@ -148,7 +150,9 @@ class VideoAndControlController extends GetxController {
     await VolumeController.to.ensureVolume();
 
     // Restore saved position (wait a bit for player to be ready)
-    final savedPosition = _getSavedPosition(media.location);
+    final savedPosition = SettingsController.to.settings.resumePlayback
+    ? _getSavedPosition(media.location)
+    : null;
     if (savedPosition != null && savedPosition > 5) {
       // Small delay to ensure player is ready
       await Future.delayed(const Duration(milliseconds: 100));

@@ -27,6 +27,9 @@ class RpKeysConstants {
   /// playlist
   static const String playlistTypeStorageKey = "playlistTypeStorageKey";
 
+  /// auto resume playback key
+  static const String resumePlaybackKey = "resumePlaybackKey";
+
   /// double-click action
   static const String doubleClickActionKey = "doubleClickActionKey";
 

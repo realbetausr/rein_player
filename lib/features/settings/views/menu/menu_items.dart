@@ -86,6 +86,17 @@ List<RpMenuItem> get defaultMenuData {
           },
         ),
         RpMenuItem(
+          icon: SettingsController.to.settings.resumePlayback
+              ? Icons.check_box
+              : Icons.check_box_outline_blank,
+          text: LocaleKeys.menuResumePlayback.tr,
+          onTap: () async {
+            await SettingsController.to.updateResumePlayback(
+              !SettingsController.to.settings.resumePlayback,
+            );
+          },
+        ),
+        RpMenuItem(
           text: LocaleKeys.menuDoubleClickAction.tr,
           icon: Icons.mouse,
           subMenuItems: [
